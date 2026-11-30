@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lungeswap",
+  "version": "${version}",
+  "name": "Lunge Swap",
+  "description": "Hold a key to swap to a spear, lunge, and swap back instantly.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.lungeswap.LungeSwapClient"],
+    "modmenu": ["com.example.lungeswap.ModMenuIntegration"]
+  },
+  "mixins": ["lungeswap.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
